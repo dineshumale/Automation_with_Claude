@@ -4,6 +4,8 @@ playwright-report/
 blob-report/
 playwright/.cache/
 .env
+playwright/.auth/
+
 
 # Office lock files
 ~$*
